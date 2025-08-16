@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Movie Finder</title>
+</head>
+
+<section id="navigation__bar">
+    <ul class="navigation__links">
+        <div class="navigation__bar--container">
+            <li>
+                <a class="nav__link">Home</a>
+            </li>
+            <li>
+                <a class="nav__link">Find your Movie</a>
+            </li>
+            <li>
+                <a class="nav__link">Contact</a>
+            </li>
+            <div class="two__columns"><input class="textbox" placeholder="Search Movie Title" onchange="searchChange(event)"><button class="movie__btn">Find Your Movie</button></div>
+        </div>
+    </ul>
+</section>
+
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="search__info">
+                <h2>Search Results:</h2>
+                <span class="searchName"
+                style="color: #f8f8f8; opacity: 1; font-size: 24px;"></span>
+                <div class="price__filter">
+                    <select name="movieSort" id="movieSort" onchange="sortChange(event)">
+                        <option disabled selected value="">Sort by year</option>
+                        <option value="newest">Newest to Oldest</option>
+                        <option value="oldest">Oldest to Newest</option>
+                    </select>
+                </div>
+            </div>
+            <section class="search">
+                <div class="movies"></div>
+            </section>
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>

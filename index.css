@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wdth,wght@75..100,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wdth,wght@75..100,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wdth,wght@75..100,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wdth@75..100&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style-type: none;
+    cursor: pointer;
+}
+
+
+/* NAVIGATION BAR */
+
+.navigation__bar--container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 12px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding-bottom: 32px;
+}
+
+.navigation__links {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.nav__link {
+    display: flex;
+    text-decoration: none;
+    margin-left: 4px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav__link:hover {
+    text-decoration: double;
+    font-weight: 700;
+    font-size: 24px;
+    transition: all 200ms ease;
+}
+
+.two__columns {
+    position: relative;
+    max-width: 725px;
+}
+
+.textbox {
+    width: 45%;
+    border-radius: 9999px;
+    border-width: 2px;
+    padding-right: 12rem;
+    padding-left: 12rem;
+    font-weight: 500;
+    right: 0px;
+    top: 0px;
+    bottom: 0px;
+    margin: 0px;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  padding-top: 1.50rem;
+  padding-bottom: 1.50rem;
+  font-weight: 700;
+  font-size: 20px;
+  --tw-text-opacity: 1;
+  border-color: rgb(226, 232, 240);
+  border-style: solid;
+  transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+  transition-duration: 300ms;
+}
+
+.movie__btn {
+  font-size: 16px;
+  position: absolute;
+  cursor: pointer;
+  right: 0px;
+  top: 0px;
+  bottom: 0px;
+  width: 12rem;
+  margin-right: -46px;
+  display: flex;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: black;
+  border-style: solid;
+  border-color: inherit;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+  color: rgb(247 250 252);
+  transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+  transition-duration: 300ms;
+}
+
+/* MOVIE LISTING */
+
+h4 {
+    color: rgba(16, 15, 15, 0.842);
+    padding: 16px;
+}
+
+h2 {
+    color: white;
+    padding: 16px;
+}
+
+h3 {
+    color: rgba(16, 15, 15, 0.842);
+    padding: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgba(0, 0, 0, 0.934);
+}
+.container {
+  margin: 0 auto;
+  padding: 0;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.row {
+    display: block;
+}
+
+.search__info {
+    display: flex;
+    padding: 16px;
+    width: 100%;
+}
+
+.searchName {
+    padding: 16px;
+    font-weight: bold;
+    align-items: center;
+    opacity: 0.5;
+    padding-right: 42rem;
+}
+
+.learn__btn {
+    border-radius: 40px;
+    font-weight: 700;
+    border-style: hidden;
+    color: blue;
+}
+
+ #movieSort { 
+     height: 50%;
+     display: flex;
+     justify-content: center;
+     color: white;
+     background-color: blue;
+ }
+
+.movie-list {
+  width: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.movies {
+    display: flex; 
+    flex-wrap: wrap;
+}
+
+.movie {
+  width: 30%;
+  background-color: #fff;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  margin: 6px;
+  border-radius: 8px;
+  transition: 300ms;
+  cursor: pointer;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.movie:hover {
+    box-shadow: 0 8px 16px 0 rgb(240, 232, 232);
+}
+
+.movie__container {
+    padding: 2px 16px;
+}
+
+.learn__btn {
+    border-radius: 8px;
+    background-color: transparent;
+    cursor: not-allowed;
+}
