@@ -212,3 +212,38 @@ body {
     background-color: transparent;
     cursor: not-allowed;
 }
+
+/* SMART PHONES / TABLETS */
+
+@media (max-width: 768px) {
+    .navigation__bar--container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .textbox {
+        width: 100%;
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .movies {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .movie {
+        width: 100%;
+        padding: 16px;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .movie__btn {
+        width: 30%;
+        margin-right: 0;
+    }
+}
